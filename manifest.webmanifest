@@ -1,0 +1,24 @@
+{
+  "name": "星尘圣诞树 · 圣诞回忆",
+  "short_name": "星尘圣诞树",
+  "description": "七色星尘圣诞树、3D星尘动物与专属回忆相册",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#040409",
+  "theme_color": "#040409",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
